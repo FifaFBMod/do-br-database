@@ -1,0 +1,54 @@
+﻿temporada;liga;competicao_id;divisao_id;fase;data;jogo_id;mandante_id;mandante;placar;extra;visitante_id;visitante;vencedor_id
+1;PLY;1000105;5005;Promoção Mata-Mata;2006-07-07;138366;2167;Saiyans;3 - 0;;1299;Avril Football club;2167
+2;PLY;1000105;5005;Promoção Mata-Mata;2006-12-02;364212;3306;flurioca;2 - 0;;5029;Another FC;3306
+3;PLY;1000105;15990002;Promoção Mata-Mata;2007-04-28;581416;5713;Goitizeiro;0 - 1;;5029;Sport Club Corinthians Paulista;5029
+4;PLY;1000105;15990004;Promoção Mata-Mata;2007-09-15;838603;4224;Nois;3 - 1;;5722;Colossos da Tijuca;4224
+5;PLY;1000105;15990005;Promoção Mata-Mata;2008-02-06;1111873;25199;Quebrados F.C;0 - 8;;12606;Osiris;12606
+6;PLY;1000105;15990006;Promoção Mata-Mata;2008-07-16;1422725;1299;Stamford Bridge F.C;2 - 1;;17104;Tombkinoker;1299
+7;PLY;1000105;15990007;Promoção Mata-Mata;2008-12-18;1718164;22068;Lebeira Clube de Desporto;0 - 2;;17104;Tombkinoker;17104
+8;PLY;1000105;15990008;Promoção Mata-Mata;2009-05-08;2010507;17572;Olympique Marseille;1 - 2;;36694;Piraloku F.C;36694
+9;PLY;1000105;15990009;Promoção Mata-Mata;2009-09-24;2305926;1270;Mosqueteiro Paulista F.C.;1 - 0;;18310;FCB Skip;1270
+10;PLY;1000105;15990010;Promoção Mata-Mata;2010-02-19;2599693;57471;São Paulo FC;0 - 0;(0-1 aet);18310;FCB Skip;18310
+11;PLY;1000105;15990011;Promoção Mata-Mata;2010-07-09;2892391;48648;Joinville Esporte Clube;2 - 0;;62589;Reggae Roots;48648
+12;PLY;1000105;15990012;Promoção Mata-Mata;2010-11-26;3185760;44292;ManchaVerde Futebol Clube;1 - 1;(1-3 aet);52323;Arvin Football Club;52323
+13;PLY;1000105;15990013;Promoção Mata-Mata;2011-04-22;3479119;56271;Real Molotov F.C;0 - 2;;1270;Mosqueteiro Paulista F.C.;1270
+14;PLY;1000105;15990014;Promoção Mata-Mata;2011-09-09;3770868;66439;Sport Club Nacional;2 - 2;(3-2 aet);56271;Real Molotov F.C;66439
+15;PLY;1000105;15990015;Promoção Mata-Mata;2012-02-03;4064060;65549;Bot Team 666;0 - 1;;2871;H.A.T.FC;2871
+16;PLY;1000105;15990016;Promoção Mata-Mata;2012-07-06;4355638;50305;Spartans Soccer Team;0 - 0;(0-3 p);2624;Red Machine F.C.;2624
+17;PLY;1000105;15990017;Promoção Mata-Mata;2012-11-23;4654176;34893;Red Sharks;0 - 0;(4-3 p);50305;Spartans Soccer Team;34893
+18;PLY;1000105;15990018;Promoção Mata-Mata;2013-04-12;4945857;67835;IronSoul Futebol Clube;1 - 3;;32779;Vélez Plate Legend;32779
+19;PLY;1000105;15990019;Promoção Mata-Mata;2013-09-01;5235071;67835;IronSoul Futebol Clube;3 - 0;;80978;Botafogo F. R.;67835
+20;PLY;1000105;15990020;Promoção Mata-Mata;2014-01-19;5524040;72515;Esporte Clube J.M.;1 - 1;(5-6 p);17572;Olympique Marseille;17572
+21;PLY;1000105;15990021;Promoção Mata-Mata;2014-07-01;5813850;32779;Vélez Plate Legend;1 - 1;(4-5 p);43469;Manchester City Football Club;43469
+22;PLY;1000105;15990022;Promoção Mata-Mata;2014-12-05;6104256;81663;Sport Club Peladeiros;1 - 0;;95769;Athletic Club Buzios;81663
+23;PLY;1000105;15990023;Promoção Mata-Mata;2015-05-14;6393226;43469;Manchester City Football Club;3 - 1;;81609;Sport Club Boleiro;43469
+24;PLY;1000105;15990024;Promoção Mata-Mata;2015-10-29;6681135;81609;Sport Club Boleiro;1 - 3;;93483;Lions Sport Club;93483
+25;PLY;1000105;15990025;Promoção Mata-Mata;2016-03-26;6968119;81663;Sport Club Peladeiros;2 - 0;;96666;CORINTHIANS-PAULISTA;81663
+26;PLY;1000105;15990026;Promoção Mata-Mata;2016-08-13;7253053;100790;Hercules São Fernando;0 - 21;;96666;CORINTHIANS-PAULISTA;96666
+27;PLY;1000105;15990027;Promoção Mata-Mata;2017-01-03;7607547;2779;Clube de Regatas VascoRibeiro;2 - 0;;100790;Hercules São Fernando;2779
+28;PLY;1000105;15990028;Promoção Mata-Mata;2017-05-24;7893445;101714;Janeiro Paolo FC;7 - 1;;96666;CORINTHIANS-PAULISTA;101714
+29;PLY;1000105;15990029;Promoção Mata-Mata;2017-10-12;8179502;2779;Clube de Regatas VascoRibeiro;2 - 1;;81663;Sport Club Peladeiros;2779
+30;PLY;1000105;15990030;Promoção Mata-Mata;2018-02-22;8465164;103698;Olímpico Clube;0 - 24;;100790;Hercules São Fernando;100790
+31;PLY;1000105;15990031;Promoção Mata-Mata;2018-07-12;8751184;104140;FC Osiris;4 - 0;;104045;FC Belo Horizonte;104140
+32;PLY;1000105;15990032;Promoção Mata-Mata;2018-11-29;9037082;104720;Vasco da Gama;12 - 0;;101714;Janeiro Paolo FC;104720
+33;PLY;1000105;15990033;Promoção Mata-Mata;2019-04-18;9323241;101714;Janeiro Paolo FC;0 - 5;;104045;FC Belo Horizonte;104045
+34;PLY;1000105;15990034;Promoção Mata-Mata;2019-09-05;9609339;101714;Janeiro Paolo FC;0 - 9;;106054;Sport Club Unicerontes;106054
+35;PLY;1000105;15990035;Promoção Mata-Mata;2020-01-23;9895538;101714;Janeiro Paolo FC;0 - 8;;106125;Real Matismo;106125
+36;PLY;1000105;15990036;Promoção Mata-Mata;2020-06-11;10182172;106096;Esporte Clube Paulista;2 - 0;;106303;Trem-Rasta da Colina;106096
+37;PLY;1000105;15990037;Promoção Mata-Mata;2020-10-29;10469100;106322;Operário EC;2 - 1;;2779;Clube de Regatas VascoRibeiro;106322
+38;PLY;1000105;15990038;Promoção Mata-Mata;2021-03-18;10756027;106059;Real Celeste;0 - 1;;106152;Campinas Futebol Clube;106152
+39;PLY;1000105;15990039;Promoção Mata-Mata;2021-08-05;11050279;106046;Capelópolis FC;2 - 0;;106610;FN United;106046
+40;PLY;1000105;15990040;Promoção Mata-Mata;2021-12-25;11358855;107646;Golden Eagle FC;4 - 4;(4-2 p);107146;Sport Club Vikings;107646
+41;PLY;1000105;15990041;Promoção Mata-Mata;2022-05-12;11668388;63845;Celta de Vigo;2 - 0;;106326;Sem Frescura FC;63845
+42;PLY;1000105;15990042;Promoção Mata-Mata;2022-10-01;11977919;100327;Sport Club Flecha;2 - 2;(2-4 aet);106326;Sem Frescura FC;106326
+43;PLY;1000105;15990043;Promoção Mata-Mata;2023-02-16;12287023;108441;bnetto;1 - 0;;108874;Bento FC;108441
+44;PLY;1000105;15990044;Promoção Mata-Mata;2023-07-06;12596473;109508;Pavel & Amigos;0 - 0;(9-8 p);108366;Na Canela do Brasil ®;109508
+45;PLY;1000105;15990045;Promoção Mata-Mata;2023-11-23;12906306;109745;Vamos Futebol Clube;0 - 2;;112690;Bangu;112690
+46;PLY;1000105;15990046;Promoção Mata-Mata;2024-04-11;13215836;63845;Celta de Vigo;2 - 4;;111441;Piratas do Clubismo;111441
+47;PLY;1000105;15990047;Promoção Mata-Mata;2024-08-29;13525425;108874;Bento FC;0 - 0;(0-1 aet);108366;Na Canela do Brasil™;108366
+48;PLY;1000105;15990048;Promoção Mata-Mata;2025-01-16;13834662;113026;Bit Futebol Clube;1 - 0;;109538;Geny F.C;113026
+49;PLY;1000105;15990049;Promoção Mata-Mata;2025-06-05;14143845;108366;Na Canela™;0 - 0;(1-0 aet);106152;Campinas Futebol Clube;108366
+50;PLY;1000105;15990050;Promoção Mata-Mata;2025-10-25;14453305;34893;Black Griffins FC;3 - 4;;108363;Candal FC;108363
+51;PLY;1000105;15990051;Promoção Mata-Mata;2026-03-12;14762607;106057;Nivek United;2 - 2;(3-2 aet);113173;The Walking Dead;106057
+52;PLY;1000105;15990052;Promoção Mata-Mata;2026-07-30;15071561;112690;Bangu;0 - 1;;114445;Big Soccer FC;114445
+53;PLY;1000105;15990053;Promoção Mata-Mata;2026-12-17;15380668;114616;Douradina City;2 - 1;;113173;The Walking Dead;114616
